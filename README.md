@@ -25,6 +25,7 @@ This repo consolidates prior community research with original Deepfield ERT anal
 | [kbotne](kbotne/) | Mirai-lineage DDoS botnet with WebSocket C2 on port 80, hex-encoded config strings, and a broken Android APK |
 | [kimwolf](kimwolf/) | Dual-purpose residential proxy and DDoS botnet, 3M+ devices observed |
 | [maskify](maskify/) | Dual-purpose proxy/DDoS botnet with ENS, IPFS, and custom P2P mesh |
+| [midbot](midbot/) | Mirai-lineage Linux DDoS and TCP-relay bot (VeilDHT) with XOR-masked DNS C2 discovery and a signed BitTorrent DHT fallback; plaintext predecessor back to October 2025 |
 | [mossadproxy](mossadproxy/) | Android TV/IoT DDoS botnet via ADB, operationally linked to ecosystem |
 | [peer4you-mirai](peer4you-mirai/) | Mirai bot whose infected devices double as peer4you residential-proxy exit nodes; the dual-use bridge in the jackskid operator cluster |
 | [potassium](potassium/) | Mirai variant with SHELL/SHOUT reverse-shell protocol on the C2 channel, three rotating campaigns from one codebase |

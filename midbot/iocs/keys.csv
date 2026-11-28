@@ -1,0 +1,9 @@
+key_hex,purpose,notes
+842596ef,config_obfuscation_constant,"Build 111: decoded[i] = cipher[i] XOR (0x11+0x25*i) XOR three shifted bytes of this 32-bit constant; 31 initialized slots; verified against the native decoder"
+ddc9aa6f,config_obfuscation_constant,"Build 113 constant; same construction, 37 initialized slots"
+d2493365,config_obfuscation_constant,"Build 115 x86-64 configuration constant. All 37 decoded entries matched the native decoder."
+753a4cbb,config_obfuscation_constant,"Build 116 m68k configuration constant. The decoded configuration includes 15 discovery domains, five C2 ports and the DHT verification key."
+a3d7f48e,dns_a_rdata_xor,"Wire-byte XOR applied to DNS A RDATA on C2 lookups (build 111 loads RDATA little-endian and XORs 0x8ef4d7a3). Raw A answers are encoded decoys - never blocklist or publish them as IP IoCs"
+154c64104a798935be5f7f54dcfe4644b062ab7618b34ab390e69e22fbc5252f,bep44_ed25519_public_verification_key,"DHT fallback: 52-char z-base-32 string in config decodes to this Ed25519 public key; public key only, no private signing key exists in the samples"
+34a3c6fb834344cffc943b30592ae076931c621e,bep44_mutable_item_target,"Unsalted SHA1 of the DHT verification key = BEP-44 mutable-item lookup target; the signed value parses as a DNS response whose A records are used directly (unlike the XOR-encoded DNS path)"
+21614ba1ff042b34914a6e7dd24b8f6ab2fef286cbf3fd36428eedca6267dd49,c2_server_ed25519_verification_key,"Pinned C2 server key: signs server_X25519 || client_X25519 || client_identity_Ed25519 in the server hello. A valid signature is the liveness test that separates real C2s from TCP-accepting decoys. Distinct from the DHT key. Public key only"

@@ -1,0 +1,13 @@
+ip,port,role,hosting,first_seen,status,notes
+51.81.104.115,,payload_delivery,AS16276 ovhcloud.com,2025-12-13,inactive,"React2Shell (CVE-2025-55182) staging; served plaintext MidBot build 858874057e3d as /nuts/x86 from 2025-12-13 to 2025-12-15, per CloudSEK (2025-12-29)"
+160.119.71.27,80,payload_delivery,AS49870 as49870.net,2026-10-28,active,"Serves /n2/box loader and 16 architecture builds; no C2 role. Same /24 as Aisuru-ecosystem C2 160.119.71.125 (co-location, not attribution)"
+46.203.233.95,"443,2222,3389,6379,8443",c2,AS215703 freakhosting.com,2026-10-29,active,"Decoded from XOR-encoded DNS A answers; server hello authenticated against pinned Ed25519 C2 key on all 5 ports, 2026-10-29"
+130.254.45.8,"443,2222,6379,8443",c2,AS22761 armoredvm.com,2026-10-29,active,"Authenticated on 443/2222/6379/8443; 3389 accepted TCP only, not promoted"
+135.136.191.231,"2222,6379",c2,AS204997 first-server.net,2026-10-29,active,"Authenticated on 2222/6379; other configured ports accepted TCP only"
+143.246.62.76,"443,2222,6379,8443",c2,AS213169 catixs.net,2026-10-29,active,"Authenticated on 4 ports, 2026-10-29"
+156.246.90.214,"443,2222,6379,8443",c2,AS61112 akilecloud.com,2026-10-29,active,"Authenticated as MidBot on 4 ports on 2026-10-29. Also a controller for the plaintext MidBot generation (build 858874057e3d): in that generation's unmasked DNS answers in April 2026, and delivered plaintext tasking on ports 23/80/123 in November 2026"
+178.83.206.213,"443,2222,6379,8443",c2,AS151419 linkless.net,2026-10-29,active,"Authenticated as MidBot on 4 ports on 2026-10-29. Also a controller address for the plaintext MidBot generation (build 858874057e3d): in that generation's DNS answers by July 2026"
+216.9.224.44,"443,2222,6379,8443",c2,AS44382 fibacloud.com,2026-10-29,active,"Authenticated on 4 ports, 2026-10-29"
+91.244.70.149,8080,relay_broker,AS215120 evolusfibre.com,2026-10-29,active,"pfcloud.top (Cloudflare NS); broker endpoint pushed in proxy_start commands; relay broker, not the authenticated C2"
+51.81.104.123,80,payload_delivery,AS16276 ovhcloud.com,2026-05-29,unknown,"Plaintext MidBot loader host: serves /n2/<arch>, named in the June 2026 telnet loader script 1d362c25 (run with tag telnet). Neighbor of 51.81.104.115, which served build 858874057e3d. URLhaus listings from 2026-05-29. Loader RE"
+162.248.101.153,80,payload_delivery,AS397031 galaxygate.net,2026-06-09,unknown,"Plaintext MidBot loader host: serves /n2/<arch>, named in the June 2026 loader scripts 10fc5966 (tag telnet) and ff15ea96 (tag asusrt). URLhaus listings from 2026-06-09. Loader RE"

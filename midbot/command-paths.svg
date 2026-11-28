@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="336" viewBox="0 0 640 336" role="img" aria-labelledby="title desc">
+  <title id="title">How a MidBot bot finds its controller and gets orders</title>
+  <desc id="desc">Step 1: an XOR-masked DNS answer gives the bot a controller address. Step 2: as a fallback, a signed record in the BitTorrent DHT gives one instead. Step 3: the controller proves its identity with a pinned key and sends orders to the bot. Step 4: build 113 can route that same conversation through another bot acting as a relay; we did not trace such a relay end to end.</desc>
+  <style>
+    svg { --ink:#182d3c; --soft:#4a6070; --rule:#c3d0d6; --blue:#176678; --gold:#8c511c; --wash:#edf5f6; --tint:#fbf2e7; }
+    @media (prefers-color-scheme:dark) { svg { --ink:#e6edf2; --soft:#aebfca; --rule:#3f525d; --blue:#85d8e3; --gold:#f0bc82; --wash:#1b343c; --tint:#392e24; } }
+    text { font-family:system-ui,-apple-system,'Segoe UI',sans-serif; fill:var(--ink); }
+    .head { font-size:13px; font-weight:600; letter-spacing:.08em; fill:var(--soft); }
+    .node { font-size:16px; font-weight:600; }
+    .sub { font-size:13px; fill:var(--soft); }
+    .lbl { font-size:13px; fill:var(--soft); text-anchor:middle; }
+    .num { font:700 13px system-ui,sans-serif; fill:var(--wash); text-anchor:middle; }
+    .numw { font:700 13px system-ui,sans-serif; fill:var(--tint); text-anchor:middle; }
+    .warmtext { fill:var(--gold); }
+    .chip { fill:var(--wash); }
+    .warm { fill:var(--tint); }
+    .dot { fill:var(--blue); }
+    .dotw { fill:var(--gold); }
+    .line { fill:none; stroke:var(--blue); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+    .maybe { fill:none; stroke:var(--gold); stroke-width:2; stroke-dasharray:5 5; stroke-linecap:round; stroke-linejoin:round; }
+    .rule { stroke:var(--rule); }
+  </style>
+  <defs>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1 8 5 1 9" fill="none" stroke="var(--blue)" stroke-width="2"/></marker>
+    <marker id="b" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1 8 5 1 9" fill="none" stroke="var(--gold)" stroke-width="2"/></marker>
+  </defs>
+
+  <text class="head" x="24" y="26">FINDING THE CONTROLLER</text>
+  <rect class="chip" x="24" y="40" width="236" height="52" rx="8"/>
+  <circle class="dot" cx="48" cy="66" r="11"/><text class="num" x="48" y="71">1</text>
+  <text class="node" x="68" y="62">DNS answer</text><text class="sub" x="68" y="80">address XOR-masked</text>
+  <rect class="chip" x="24" y="104" width="236" height="52" rx="8"/>
+  <circle class="dot" cx="48" cy="130" r="11"/><text class="num" x="48" y="135">2</text>
+  <text class="node" x="68" y="126">Signed DHT record</text><text class="sub" x="68" y="144">fallback, own key</text>
+  <path class="line" d="M268 66 H300 Q312 66 312 78 V98 M268 130 H300 Q312 130 312 118 V98 M312 98 H392" marker-end="url(#a)"/>
+  <rect class="chip" x="400" y="72" width="216" height="52" rx="8"/>
+  <text class="node" x="420" y="94">Controller address</text><text class="sub" x="420" y="112">what the bot dials</text>
+
+  <path class="rule" d="M24 178 H616"/>
+
+  <text class="head" x="24" y="206">GETTING ORDERS</text>
+  <rect class="chip" x="24" y="220" width="200" height="52" rx="8"/>
+  <circle class="dot" cx="48" cy="246" r="11"/><text class="num" x="48" y="251">3</text>
+  <text class="node" x="68" y="242">Controller</text><text class="sub" x="68" y="260">signs with pinned key</text>
+  <rect class="chip" x="464" y="220" width="152" height="52" rx="8"/>
+  <text class="node" x="484" y="242">Bot</text><text class="sub" x="484" y="260">obeys</text>
+  <path class="line" d="M232 238 H455" marker-end="url(#a)"/>
+  <text class="lbl" x="344" y="230">authenticated orders</text>
+  <path class="maybe" d="M112 280 V296 Q112 304 120 304 H238 M426 304 H532 Q540 304 540 296 V281" marker-end="url(#b)"/>
+  <rect class="warm" x="244" y="282" width="176" height="44" rx="8"/>
+  <circle class="dotw" cx="266" cy="304" r="11"/><text class="numw" x="266" y="309">4</text>
+  <text class="node warmtext" x="284" y="301">Relay bot</text><text class="sub warmtext" x="284" y="318">possible, build 113</text>
+</svg>
