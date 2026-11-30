@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="408" viewBox="0 0 640 408" role="img" aria-labelledby="title desc">
+  <title id="title">Share of target addresses RondoDox controllers tasked, by country, network and destination port, 1 October to 29 November 2026</title>
+  <desc id="desc">Country: United States 41%, Germany 8%, Brazil 6%, France 5%, other 40%; Network: Amazon 12%, OVHcloud 12%, Cloudflare 7%, Google 7%, other 62%; Destination port (an address can have several): None (GRE, ICMP, raw floods) 50%, 80 (HTTP) 12%, 22 (SSH) 9%, 443 (HTTPS) 7%, 25565 (Minecraft Java) 7%, 30120 (FiveM) 6%, 53 (DNS) 6%, 3074 (Xbox Live) 3%, 1194 (OpenVPN) 3%</desc>
+  <style>
+    svg { --ink:#191919; --soft:#5c5c5c; --rule:#c2c2c2;
+          --s1:#257de0; --s2:#f47230; --s3:#00b894; --s4:#f2a600; --other:#c9c9c9;
+          --bar:#6a4ce2; --na:#c9c9c9; --on:#ffffff; --ondark:#0b0b0b; }
+    @media (prefers-color-scheme:dark) { svg {
+          --ink:#efefef; --soft:#a8a8a8; --rule:#474747;
+          --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --other:#4a4a4a;
+          --bar:#9887ef; --na:#4a4a4a; --on:#ffffff; --ondark:#ffffff; } }
+    text { font-family:system-ui,-apple-system,'Segoe UI',sans-serif; font-size:13px;
+           fill:#191919; fill:var(--ink); }
+    .head { font-weight:600; letter-spacing:.08em; fill:#5c5c5c; fill:var(--soft); }
+    .val { fill:#5c5c5c; fill:var(--soft); font-variant-numeric:tabular-nums; }
+    .in { font-weight:600; fill:#ffffff; fill:var(--on); }
+    .in-dark { font-weight:600; fill:#0b0b0b; fill:var(--ondark); }
+    .s1 { fill:#257de0; fill:var(--s1); } .s2 { fill:#f47230; fill:var(--s2); }
+    .s3 { fill:#00b894; fill:var(--s3); } .s4 { fill:#f2a600; fill:var(--s4); }
+    .other { fill:#c9c9c9; fill:var(--other); }
+    .bar { fill:#6a4ce2; fill:var(--bar); } .na { fill:#c9c9c9; fill:var(--na); }
+    .rule { stroke:#c2c2c2; stroke:var(--rule); stroke-width:1; }
+  </style>
+  <text class="head" x="0" y="14">COUNTRY</text>
+  <g><title>United States: 41%</title>
+    <rect class="s1" x="0.0" y="24" width="257.2" height="28" rx="4"/>
+    <text class="in" x="8.0" y="43">41%</text></g>
+  <g><title>Germany: 8%</title>
+    <rect class="s2" x="259.2" y="24" width="53.5" height="28" rx="4"/>
+    <text class="in" x="267.2" y="43">8%</text></g>
+  <g><title>Brazil: 6%</title>
+    <rect class="s3" x="314.7" y="24" width="38.3" height="28" rx="4"/>
+    <text class="in" x="322.7" y="43">6%</text></g>
+  <g><title>France: 5%</title>
+    <rect class="s4" x="355.0" y="24" width="32.4" height="28" rx="4"/>
+    <text class="in-dark" x="363.0" y="43">5%</text></g>
+  <g><title>Other: 40%</title>
+    <rect class="other" x="389.4" y="24" width="250.6" height="28" rx="4"/>
+    <text class="in-dark" x="397.4" y="43">40%</text></g>
+  <rect class="s1" x="0" y="64" width="10" height="10" rx="2"/>
+  <text class="val" x="15" y="74">United States</text>
+  <rect class="s2" x="128.7" y="64" width="10" height="10" rx="2"/>
+  <text class="val" x="143.7" y="74">Germany</text>
+  <rect class="s3" x="216.0" y="64" width="10" height="10" rx="2"/>
+  <text class="val" x="231.0" y="74">Brazil</text>
+  <rect class="s4" x="296.4" y="64" width="10" height="10" rx="2"/>
+  <text class="val" x="311.4" y="74">France</text>
+  <rect class="other" x="376.79999999999995" y="64" width="10" height="10" rx="2"/>
+  <text class="val" x="391.79999999999995" y="74">Other</text>
+  <text class="head" x="0" y="108">NETWORK</text>
+  <g><title>Amazon: 12%</title>
+    <rect class="s1" x="0.0" y="118" width="78.6" height="28" rx="4"/>
+    <text class="in" x="8.0" y="137">12%</text></g>
+  <g><title>OVHcloud: 12%</title>
+    <rect class="s2" x="80.6" y="118" width="76.3" height="28" rx="4"/>
+    <text class="in" x="88.6" y="137">12%</text></g>
+  <g><title>Cloudflare: 7%</title>
+    <rect class="s3" x="158.9" y="118" width="43.3" height="28" rx="4"/>
+    <text class="in" x="166.9" y="137">7%</text></g>
+  <g><title>Google: 7%</title>
+    <rect class="s4" x="204.1" y="118" width="41.6" height="28" rx="4"/>
+    <text class="in-dark" x="212.1" y="137">7%</text></g>
+  <g><title>Other: 62%</title>
+    <rect class="other" x="247.7" y="118" width="392.3" height="28" rx="4"/>
+    <text class="in-dark" x="255.7" y="137">62%</text></g>
+  <rect class="s1" x="0" y="158" width="10" height="10" rx="2"/>
+  <text class="val" x="15" y="168">Amazon</text>
+  <rect class="s2" x="80.4" y="158" width="10" height="10" rx="2"/>
+  <text class="val" x="95.4" y="168">OVHcloud</text>
+  <rect class="s3" x="174.60000000000002" y="158" width="10" height="10" rx="2"/>
+  <text class="val" x="189.60000000000002" y="168">Cloudflare</text>
+  <rect class="s4" x="282.6" y="158" width="10" height="10" rx="2"/>
+  <text class="val" x="297.6" y="168">Google</text>
+  <rect class="other" x="363.0" y="158" width="10" height="10" rx="2"/>
+  <text class="val" x="378.0" y="168">Other</text>
+  <text class="head" x="0" y="202">DESTINATION PORT</text>
+  <g><title>None (GRE, ICMP, raw floods): 50%</title>
+    <text x="0" y="224">None (GRE, ICMP, raw floods)</text>
+    <path class="na" d="M200,212 H526.0 A4,4 0 0 1 530.0,216 V222 A4,4 0 0 1 526.0,226 H200 Z"/>
+    <text class="val" x="536.0" y="224">50%</text></g>
+  <g><title>80 (HTTP): 12%</title>
+    <text x="0" y="246">80 (HTTP)</text>
+    <path class="bar" d="M200,234 H273.2 A4,4 0 0 1 277.2,238 V244 A4,4 0 0 1 273.2,248 H200 Z"/>
+    <text class="val" x="283.2" y="246">12%</text></g>
+  <g><title>22 (SSH): 9%</title>
+    <text x="0" y="268">22 (SSH)</text>
+    <path class="bar" d="M200,256 H257.5 A4,4 0 0 1 261.5,260 V266 A4,4 0 0 1 257.5,270 H200 Z"/>
+    <text class="val" x="267.5" y="268">9%</text></g>
+  <g><title>443 (HTTPS): 7%</title>
+    <text x="0" y="290">443 (HTTPS)</text>
+    <path class="bar" d="M200,278 H242.5 A4,4 0 0 1 246.5,282 V288 A4,4 0 0 1 242.5,292 H200 Z"/>
+    <text class="val" x="252.5" y="290">7%</text></g>
+  <g><title>25565 (Minecraft Java): 7%</title>
+    <text x="0" y="312">25565 (Minecraft Java)</text>
+    <path class="bar" d="M200,300 H238.7 A4,4 0 0 1 242.7,304 V310 A4,4 0 0 1 238.7,314 H200 Z"/>
+    <text class="val" x="248.7" y="312">7%</text></g>
+  <g><title>30120 (FiveM): 6%</title>
+    <text x="0" y="334">30120 (FiveM)</text>
+    <path class="bar" d="M200,322 H235.3 A4,4 0 0 1 239.3,326 V332 A4,4 0 0 1 235.3,336 H200 Z"/>
+    <text class="val" x="245.3" y="334">6%</text></g>
+  <g><title>53 (DNS): 6%</title>
+    <text x="0" y="356">53 (DNS)</text>
+    <path class="bar" d="M200,344 H232.9 A4,4 0 0 1 236.9,348 V354 A4,4 0 0 1 232.9,358 H200 Z"/>
+    <text class="val" x="242.9" y="356">6%</text></g>
+  <g><title>3074 (Xbox Live): 3%</title>
+    <text x="0" y="378">3074 (Xbox Live)</text>
+    <path class="bar" d="M200,366 H217.2 A4,4 0 0 1 221.2,370 V376 A4,4 0 0 1 217.2,380 H200 Z"/>
+    <text class="val" x="227.2" y="378">3%</text></g>
+  <g><title>1194 (OpenVPN): 3%</title>
+    <text x="0" y="400">1194 (OpenVPN)</text>
+    <path class="bar" d="M200,388 H215.5 A4,4 0 0 1 219.5,392 V398 A4,4 0 0 1 215.5,402 H200 Z"/>
+    <text class="val" x="225.5" y="400">3%</text></g>
+  <line class="rule" x1="199.5" y1="209" x2="199.5" y2="405"/>
+</svg>

@@ -29,6 +29,7 @@ This repo consolidates prior community research with original Deepfield ERT anal
 | [mossadproxy](mossadproxy/) | Android TV/IoT DDoS botnet via ADB, operationally linked to ecosystem |
 | [peer4you-mirai](peer4you-mirai/) | Mirai bot whose infected devices double as peer4you residential-proxy exit nodes; the dual-use bridge in the jackskid operator cluster |
 | [potassium](potassium/) | Mirai variant with SHELL/SHOUT reverse-shell protocol on the C2 channel, three rotating campaigns from one codebase |
+| [rondodox](rondodox/) | Multi-architecture Linux/IoT DDoS and Monero-mining botnet spread by a long exploit list; current text command grammar, 2026 `:8443` controllers with XMRig proxies on `:443`, and two months of tasking |
 | [trees4sale](trees4sale/) | Residential-proxy relay (peer4you proxyware) with the DDoS engine removed; exposes exits directly via UPnP RELAY port-mappings |
 | [vibenet](vibenet/) | Custom DDoS-and-proxy family whose latest no-libc Linux build ships its own TLS/QUIC/HTTP3 stack to flood at Layer 7 behind a browser fingerprint, with on-chain ENS command-and-control |
 

@@ -1,0 +1,12 @@
+ip,port,role,hosting,first_seen,status,notes
+45.125.66.100,8443,c2,Serveroffer / AS133398,2026-09-15,active,"Text C2; observed sending attack commands 2026-09-15 to 2026-11-29. Previously reported by Bitsight and NICTER"
+45.153.34.46,8443,c2,TechTies / AS197170,2026-10-08,active,"Text C2; observed sending attack commands 2026-10-08 to 2026-11-29. NICTER listed the address without a port"
+141.98.10.168,8443,c2,HostBaltic / AS209605,2026-10-08,active,"Text C2; observed sending attack commands 2026-10-08 to 2026-11-29. First pool in the miner command of build a7de1484"
+45.94.31.89,443,mining_proxy,1337 Services / AS210558,2026-03,unknown,"XMRig TLS proxy used by the softirq miner; previously reported by Bitsight and NICTER"
+141.98.10.168,443,mining_proxy,HostBaltic / AS209605,2026-10-08,active,"XMRig TLS proxy (XMRig default self-signed certificate, CN=localhost); same host as the :8443 C2"
+45.153.34.46,443,mining_proxy,TechTies / AS197170,2026-07-23,active,"XMRig TLS proxy (XMRig default self-signed certificate, CN=localhost, generated 2026-07-05); same host as the :8443 C2"
+45.125.66.100,443,mining_proxy,Serveroffer / AS133398,2026-10-08,active,"XMRig TLS proxy (XMRig default self-signed certificate, CN=localhost, generated 2026-07-05); same host as the :8443 C2"
+94.249.230.216,80,payload,Tube-Hosting / AS49581,2026-08-29,active,"Delivery host for rondo.\zqq in TP-Link Archer CVE-2023-1389 exploitation attempts seen on our web honeypot 2026-08-29; named in a .sys update task from 45.125.66.100:8443 on 2026-10-02; serves some requests a 3,349-byte decoy page (sha256 21ff924eea5ff06c183ef84264a0eb0e0d5c5806be4c76f850dd33f0fffb4b48). Loaders rondo.bin (2026-09) and rondo.naz and rondo.qpu (2026-11) fetch rondo.N.jpg builds from this host, and builds db75d146 and 35854c38 carry it as their download host"
+45.153.34.153,80,payload,TechTies / AS197170,2026-07,inactive,"July 2026 loader host: loader b5d0ed39 fetches rondo.N.jpg per architecture from it and runs ./rondo fortinet.<arch>; also reported by NICTER; nothing served on port 80 on 2026-11-30 (port 443 last checked, no answer, 2026-11-28)"
+204.10.194.134,80,payload,AccurisHosting,2026-05-29,inactive,"LB-LINK campaign loader host (rondo.N.jpg per architecture, run with the lblink.<arch> tag); also reported by NICTER"
+83.150.218.93,65534,c2,YORKHOST / AS199415,2026-03,unknown,"Hardcoded with port 65534 in build 42aa7155; address previously reported by Fortinet and Bitsight"
