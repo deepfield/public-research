@@ -43,6 +43,7 @@ Standalone analyses that don't map to a single botnet family.
 | 2026-03-20 | [Aisuru ecosystem](reports/2026-03-20-aisuru-ecosystem.md) | Four DDoS botnets traced to one ecosystem via shared code, crypto, and infrastructure |
 | 2026-06-18 | [RoboVPN / Neunative](reports/2026-06-18-robovpn-neunative.md) | Commercial VPN bundling a residential-proxy SDK that shares the Vo1d/Popa C2 backend |
 | 2026-07-24 | [Jackskid's residential proxy, brought to you by UPnP](reports/2026-07-24-jackskid-residential-proxy-upnp.md) | A residential-proxy botnet that publishes its exits through UPnP, traced to the same operator as the jackskid DDoS family via a shared key and funding wallet |
+| 2026-12-14 | [Reverse engineering malware with LLMs](reports/2026-12-14-llm-reverse-engineering.md) | Joint work with Comcast and Spectrum: LLM output treated as a hypothesis and checked against emulation, wire bytes and live C2 before it feeds blocking |
 
 ## Feedback
 
