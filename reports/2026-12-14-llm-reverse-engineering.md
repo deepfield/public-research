@@ -8,7 +8,7 @@
 
 As DDoS-for-hire operators and residential-proxy networks continued to evolve their malware, infrastructure, and command-and-control methods, our joint research team set out to determine whether large language models (LLMs) could help accelerate the reverse-engineering process while neither compromising the accuracy needed for defensive action nor blocking legitimate traffic.
 
-The investigation covered an interconnected ecosystem of DDoS-for-hire botnets, residential-proxy networks, and compromised consumer devices. The malware families used DNS TXT records, DNS-over-HTTPS, blockchain-based controller discovery, encrypted binary protocols, and traditional command-and-control designs. New malware releases frequently changed configurations, protocol details, infrastructure, and attack capabilities.
+The investigation covered an interconnected ecosystem of DDoS-for-hire botnets, residential-proxy networks, and compromised consumer devices. The malware families used [DNS TXT records](../datasurge/), [DNS-over-HTTPS](../jackskid/), [blockchain-based controller discovery](../vibenet/), encrypted binary protocols, and traditional command-and-control designs. New malware releases frequently changed configurations, protocol details, infrastructure, and attack capabilities.
 
 We used LLMs to accelerate the first-pass analysis of decompiled code and help convert candidate interpretations into testable implementations. The team treated each output as a hypothesis rather than a conclusion, validating results through protocol reconstruction, custom clients, malware emulation, byte-level comparison, captured network data, and observable controller behavior. **This workflow dramatically shortened the path from acquiring a changed malware build to understanding its behavior and updating defenses.**
 
@@ -24,7 +24,7 @@ Analysts use this output to determine how a sample stores and decodes its config
 
 In this research, we found that LLMs could help explain unfamiliar decompiled functions, identify likely cryptographic and network-processing routines, and translate candidate logic into analysis code. Some interpretations accelerated implementation. Others were internally consistent but incompatible with the binary's behavior. Fluency and technical terminology did not inherently establish correctness.
 
-Our workflow converted interpretations into executable tests. Depending on the question, validation came from running the malware's own code in an emulator, comparing bytes on the wire, reproducing the protocol in a client, or testing behavior against observed infrastructure.
+Our workflow converted interpretations into executable tests. Depending on the question, validation came from [running the malware's own code in an emulator](../rondodox/), comparing bytes on the wire, reproducing the protocol in a client, or testing behavior against observed infrastructure.
 
 ## Mapping an evolving threat ecosystem
 
@@ -35,7 +35,7 @@ The investigation required more than analyzing malware families independently. R
 3. [Residential-proxy activity associated with the same broader operator ecosystem](2026-07-24-jackskid-residential-proxy-upnp.md)
 4. [Localhost as an attack multiplier: ResProxy co-infection and lateral expansion](https://corporate.comcast.com/press/releases/localhost-as-an-attack-multiplier-resproxy-co-infection-and-lateral-expansion)
 
-Our current analysis built on previous work to connect malware behavior on Android TV boxes, home routers, and other consumer devices with residential proxy network infrastructure. It also had to accommodate families that used different discovery and communication methods, including DNS TXT records, DNS-over-HTTPS, public blockchain-based resolution, encrypted custom protocols, and conventional botnet architectures.
+Our current analysis built on previous work to connect malware behavior on [Android TV boxes](../katana/), [home routers](../trees4sale/), and other consumer devices with residential proxy network infrastructure. It also had to accommodate families that used different discovery and communication methods, including DNS TXT records, DNS-over-HTTPS, public blockchain-based resolution, encrypted custom protocols, and conventional botnet architectures.
 
 The central analytical challenge was determining which observations remained relevant as families, releases, protocols, and infrastructure changed in parallel. A single sample could involve compiler artifacts, obfuscation, configuration encoding, controller resolution, cryptographic routines, message framing, command identifiers, attack parameters, and infrastructure relationships. Treating those findings as connected evidence rather than isolated details allowed the team to test new behavior against what was already known.
 
